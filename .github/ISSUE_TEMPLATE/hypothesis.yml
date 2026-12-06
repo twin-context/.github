@@ -1,0 +1,33 @@
+name: Hypothesis
+description: A provable assertion worth learning about through experimentation.
+title: "Hypothesis: "
+type: Hypothesis
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A hypothesis is tested by its sub-issues: either child hypotheses or fitness functions. Add them as sub-issues after creating this issue. A hypothesis is untested while its **Verdict** field is empty. When the evidence is in, set Verdict to Supported, Not supported, or Inconclusive, and close the issue.
+  - type: textarea
+    id: statement
+    attributes:
+      label: Statement
+      description: The assertion, stated so that evidence could prove it wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: compared-against
+    attributes:
+      label: Compared against
+      description: The baseline or alternative the hypothesis is measured against, if any.
+  - type: textarea
+    id: supported-when
+    attributes:
+      label: Supported when
+      description: How the results of the sub-issues add up to a verdict.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Known limits
+      description: Biases or gaps in how we can test this, and how we might close them later.
