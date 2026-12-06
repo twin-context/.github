@@ -24,8 +24,6 @@ body:
     attributes:
       label: Supported when
       description: How the results of the sub-issues add up to a verdict.
-    validations:
-      required: true
   - type: textarea
     id: limits
     attributes:
