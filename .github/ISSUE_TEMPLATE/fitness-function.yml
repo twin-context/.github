@@ -1,0 +1,35 @@
+name: Fitness function
+description: A specific measure of how close a system comes to a stated goal, for testing a hypothesis.
+title: "Fitness function: "
+type: Fitness function
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Add this issue as a sub-issue of the hypothesis it tests. A fitness function is unmeasured while its **Result** field is empty. For each reading, add a comment with the value and a link to the experiment folder and commit it came from, then set **Result** to Met or Not met for that reading and **Last measured** to its date. Keep the issue open while it is still being measured, and close it when its hypothesis gets a verdict.
+  - type: textarea
+    id: measure
+    attributes:
+      label: Measure
+      description: Exactly what is measured, with units.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: How and when a reading is taken, so anyone could repeat it.
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: Target
+      description: The reading that counts as meeting the goal.
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Baseline
+      description: The reading for the alternative we compare against, or how we will get one.
